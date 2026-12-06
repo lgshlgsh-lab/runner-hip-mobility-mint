@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#eaf3ed">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>RUNNER HIP MOBILITY Mint｜開髖訓練</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="hip.css">
+</head>
+<body>
+<main class="hip">
+<header class="mast"><div class="brand"><span class="brandicon">R</span><div><strong>RUNNER <span>MINT</span></strong><small>HIP MOBILITY / 18 MIN</small></div></div><button id="audio" class="audio" aria-label="切換音效" aria-pressed="true">♪ 音效開</button></header>
+<section class="intro"><div><div class="kicker">MOBILITY SESSION / 03</div><h1>開髖訓練<span>.</span></h1><p>活動度 · 主動控制 · 深層伸展</p></div><div class="tot"><small>剩餘總時間</small><b id="total" data-testid="total">18:00</b><span>10 動作 / 18 分鐘</span></div></section>
+<div id="track" class="track" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+<div class="work"><section class="stage">
+<div class="stagehead"><span class="pill" id="pill"></span><span class="side" id="side"></span></div>
+<div id="views" class="view-switch" role="group" aria-label="示範影片視角" hidden><span>示範視角</span><div class="view-options"><button id="original" type="button" aria-pressed="true">原始視角</button><button id="bottom" type="button" aria-pressed="false">正下方視角</button></div></div>
+<div class="media"><video id="video" muted loop playsinline preload="auto" poster="assets/coach.jpg"></video><div class="mediahint" id="loading">載入示範影片中</div><div class="mediahint" id="error" hidden>影片無法播放 · <button id="retry">重試</button></div><div class="overlay"><small id="timerlabel">準備好就開始</small><b id="timer" data-testid="timer">01:00</b></div></div>
+<div class="desc"><h2 id="name"></h2><p class="en" id="en"></p><p id="cue"></p></div>
+<div class="controls"><button id="prev">上一段</button><button class="start" id="start">開始訓練</button><button id="next">下一段</button></div><div class="under"><button id="reset">↺ 重新開始</button><span id="segment"></span></div></section>
+<aside class="playlist"><div class="listhead"><h3>今日課表</h3><span>18:00</span></div><div id="playlist"></div></aside></div>
+<footer>輕柔控制活動角度，避免鼠蹊刺痛、髖部夾擠或膝痛。<span>RUNNER MINT / HIP MOBILITY</span></footer>
+</main><script src="moves.js"></script><script src="videos.js"></script><script src="training.js"></script>
+</body></html>

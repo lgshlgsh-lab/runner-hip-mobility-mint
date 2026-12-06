@@ -1,7 +1,5 @@
 # RUNNER HIP MOBILITY Mint
 
-18 分鐘開髖訓練：10 個動作、16 個段落、12 支已驗收影片。H8/H9 提供雙視角切換。
+18-minute hip mobility course: 10 movements, 16 timed segments, 12 approved MP4 clips. H8 and H9 provide original and bottom-view toggles, without changing training time. Static HTML/CSS/JS, no dependencies or remote video URLs.
 
-網站及影片採用本機相對路徑，無須 Higgsfield 登入。GitHub Pages 為公開網站，noindex 不等於私人存取限制。
-
-部署：Settings → Pages → Deploy from a branch → main → / (root)。
+For GitHub Pages: publish the repository's main branch from /(root). All files in this folder must remain together.

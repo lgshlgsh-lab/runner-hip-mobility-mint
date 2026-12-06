@@ -1,0 +1,34 @@
+name: Import approved hip mobility site
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-site.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and extract approved archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 'https://d2ol7oe51mr4n9.cloudfront.net/user_3MpbR5I3zlQ12ptVHGEoxAbfTzK/86485b83-852a-4926-a7ac-1bc5b06e75d2.zip' -o "$RUNNER_TEMP/site.zip"
+          echo 'a0f3dbbe60ca9516dbd509728aa34c293547d787f4d2f270fa280f533541edd4  '"$RUNNER_TEMP/site.zip" | sha256sum -c -
+          unzip -q -o "$RUNNER_TEMP/site.zip" -d .
+          test "$(find assets/videos -type f -name '*.mp4' | wc -l)" -eq 12
+          node --check training.js
+          node --check moves.js
+          node --check videos.js
+      - name: Commit static site and approved media
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .nojekyll README.md index.html hip.css moves.js training.js videos.js assets
+          if ! git diff --cached --quiet; then
+            git commit -m 'Import complete approved hip mobility site and twelve MP4 clips'
+            git push origin HEAD:main
+          fi

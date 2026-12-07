@@ -8,11 +8,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>RUNNER HIP MOBILITY Mint｜開髖訓練</title>
 <link rel="icon" href="assets/favicon.svg">
-<link rel="stylesheet" href="hip.css">
+<link rel="stylesheet" href="hip.css?v=music1">
 </head>
 <body>
 <main class="hip">
 <header class="mast"><div class="brand"><span class="brandicon">R</span><div><strong>RUNNER <span>MINT</span></strong><small>HIP MOBILITY / 18 MIN</small></div></div><button id="audio" class="audio" aria-label="切換音效" aria-pressed="true">♪ 音效開</button></header>
+<div class="music-controls" role="group" aria-label="背景音樂設定"><button id="music-toggle" class="audio" aria-pressed="true">♪ 背景音樂開</button><label for="music-volume">音量</label><input id="music-volume" type="range" min="0" max="100" value="35" aria-label="背景音樂音量"><output id="music-level" for="music-volume">35%</output><small id="music-status" role="status"></small></div>
 <section class="intro"><div><div class="kicker">MOBILITY SESSION / 03</div><h1>開髖訓練<span>.</span></h1><p>活動度 · 主動控制 · 深層伸展</p></div><div class="tot"><small>剩餘總時間</small><b id="total" data-testid="total">18:00</b><span>10 動作 / 18 分鐘</span></div></section>
 <div id="track" class="track" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><i></i></div>
 <div class="work"><section class="stage">
@@ -23,5 +24,5 @@
 <div class="controls"><button id="prev">上一段</button><button class="start" id="start">開始訓練</button><button id="next">下一段</button></div><div class="under"><button id="reset">↺ 重新開始</button><span id="segment"></span></div></section>
 <aside class="playlist"><div class="listhead"><h3>今日課表</h3><span>18:00</span></div><div id="playlist"></div></aside></div>
 <footer>輕柔控制活動角度，避免鼠蹊刺痛、髖部夾擠或膝痛。<span>RUNNER MINT / HIP MOBILITY</span></footer>
-</main><script src="moves.js"></script><script src="videos.js"></script><script src="training.js"></script>
+</main><script src="moves.js"></script><script src="videos.js"></script><script src="music.js?v=1"></script><script src="training.js?v=music1"></script>
 </body></html>
